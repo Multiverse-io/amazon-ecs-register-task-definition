@@ -67,7 +67,7 @@ Follow the conventions in this repository's `README.md`, `CONTRIBUTING.md` and a
 
 #### Purpose
 
-- This is a fork of the AWS `amazon-ecs-deploy-task-definition` GitHub Action. It registers ECS task definitions and deploys to ECS services. Changes here affect deployment pipelines across the org.
+- This fork of the AWS `amazon-ecs-deploy-task-definition` GitHub Action performs task definition registration only. It reads a task definition file and returns the registered task definition ARN. Changes here affect deployment pipelines that use that ARN.
 
 #### Build & Distribution
 
@@ -80,7 +80,7 @@ Follow the conventions in this repository's `README.md`, `CONTRIBUTING.md` and a
 
 #### Security
 
-- This action handles AWS credentials and ECS deployments. Do not log or expose AWS credentials, task definition secrets, or container environment variables in action output.
+- This action uses AWS credentials to register ECS task definitions. Do not log or expose AWS credentials, task definition secrets, or container environment variables in action output.
 
 ### Look closely at
 
